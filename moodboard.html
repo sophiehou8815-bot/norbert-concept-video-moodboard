@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Festival Concept Video Moodboard for Norbert</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #171717;
+      --muted: #5e5e5e;
+      --paper: #f7f4ee;
+      --panel: #ffffff;
+      --line: #d8d2c7;
+      --red: #b7352d;
+      --green: #2e6650;
+      --blue: #315f90;
+      --gold: #aa7b24;
+      --shadow: 0 18px 50px rgba(23, 23, 23, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, rgba(183, 53, 45, 0.05), transparent 26%),
+        linear-gradient(180deg, #fbfaf6 0%, var(--paper) 44%, #f1eee8 100%);
+      letter-spacing: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+      gap: 28px;
+      align-items: end;
+      min-height: 92vh;
+      padding: 34px 0 46px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-media {
+      min-width: 0;
+    }
+
+    .eyebrow {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin: 0 0 18px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 36px;
+      height: 2px;
+      background: var(--green);
+      display: inline-block;
+    }
+
+    h1 {
+      max-width: 880px;
+      margin: 0 0 24px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(48px, 7vw, 96px);
+      line-height: 0.92;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 720px;
+      margin: 0 0 28px;
+      color: #2e2e2e;
+      font-size: clamp(17px, 2vw, 23px);
+      line-height: 1.45;
+    }
+
+    .hero-copy {
+      padding-bottom: 2px;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 28px 0 0;
+    }
+
+    .nav a {
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 999px;
+      padding: 10px 14px;
+      color: #303030;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .feature-video,
+    .video-card video {
+      display: block;
+      width: 100%;
+      background: #101010;
+      border: 1px solid rgba(23, 23, 23, 0.18);
+      object-fit: cover;
+    }
+
+    .feature-video {
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .video-card video {
+      aspect-ratio: 16 / 9;
+      border-radius: 8px 8px 0 0;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 0;
+    }
+
+    .tag {
+      border: 1px solid rgba(23, 23, 23, 0.13);
+      border-radius: 999px;
+      padding: 7px 10px;
+      color: #2d2d2d;
+      background: rgba(255, 255, 255, 0.62);
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .section {
+      padding: 54px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: minmax(220px, 0.42fr) minmax(0, 0.58fr);
+      gap: 30px;
+      margin: 0 0 24px;
+      align-items: end;
+    }
+
+    .section-kicker {
+      margin: 0 0 8px;
+      color: var(--red);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(31px, 4vw, 54px);
+      line-height: 1;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
+    .section-intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.55;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .grid.three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .video-card {
+      min-width: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      box-shadow: 0 12px 32px rgba(23, 23, 23, 0.08);
+    }
+
+    .card-body {
+      padding: 18px;
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 12px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .label::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: currentColor;
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .card-body p,
+    .note p,
+    .sequence li {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.52;
+    }
+
+    .phrase-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .phrase {
+      min-height: 116px;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+      border-radius: 8px;
+      color: #fff;
+      font-weight: 900;
+      line-height: 1.05;
+      background: var(--ink);
+    }
+
+    .phrase:nth-child(2) {
+      background: var(--red);
+    }
+
+    .phrase:nth-child(3) {
+      background: var(--green);
+    }
+
+    .phrase:nth-child(4) {
+      background: var(--blue);
+    }
+
+    .note {
+      display: grid;
+      grid-template-columns: minmax(0, 0.36fr) minmax(0, 0.64fr);
+      gap: 22px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .note strong {
+      color: var(--ink);
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    .sequence {
+      counter-reset: step;
+      display: grid;
+      gap: 12px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .sequence li {
+      counter-increment: step;
+      display: grid;
+      grid-template-columns: 42px minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+
+    .sequence li::before {
+      content: counter(step, decimal-leading-zero);
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--ink);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .sequence strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+      font-size: 16px;
+    }
+
+    .closing {
+      padding: 42px 0 52px;
+    }
+
+    .message {
+      padding: 24px;
+      border-left: 4px solid var(--red);
+      border-radius: 8px;
+      background: var(--panel);
+      box-shadow: 0 12px 32px rgba(23, 23, 23, 0.07);
+    }
+
+    .message p {
+      color: #353535;
+      font-size: 16px;
+      line-height: 1.58;
+    }
+
+    @media (max-width: 860px) {
+      .hero,
+      .section-header,
+      .note {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-top: 24px;
+      }
+
+      .grid,
+      .grid.three,
+      .phrase-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .page {
+        width: min(100% - 22px, 1180px);
+      }
+
+      h1 {
+        font-size: 44px;
+      }
+
+      .section {
+        padding: 42px 0;
+      }
+
+      .card-body,
+      .note,
+      .message {
+        padding: 16px;
+      }
+
+      .sequence li {
+        grid-template-columns: 34px minmax(0, 1fr);
+        gap: 12px;
+      }
+
+      .sequence li::before {
+        width: 34px;
+        height: 34px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Music Festival Concept Video</p>
+        <h1>Moodboard for Norbert</h1>
+        <p class="lead">A free, alive, music-led concept film with a cinematic heroine presence and a subtle oriental/anime-inspired visual layer in the edit.</p>
+        <div class="tag-row" aria-label="Visual keywords">
+          <span class="tag">Free</span>
+          <span class="tag">Alive</span>
+          <span class="tag">Music-driven</span>
+          <span class="tag">Cinematic</span>
+          <span class="tag">Eastern texture</span>
+        </div>
+        <nav class="nav" aria-label="Moodboard sections">
+          <a href="#main">Main</a>
+          <a href="#heroine">Heroine</a>
+          <a href="#vibe">Vibe</a>
+          <a href="#oriental">Oriental Layer</a>
+          <a href="#editing">Editing</a>
+          <a href="#watch">Viewing Order</a>
+        </nav>
+      </div>
+
+      <div class="hero-media">
+        <video class="feature-video" src="main reference.mp4" controls muted playsinline preload="metadata"></video>
+      </div>
+    </section>
+
+    <section class="section" id="main">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">01 / North Star</p>
+          <h2>Main Concept</h2>
+        </div>
+        <p class="section-intro">Use the main reference as the closest guide for the overall world, rhythm, camera feeling, and structure.</p>
+      </div>
+      <div class="note">
+        <strong>Core direction</strong>
+        <p>The film should feel instinctive and alive, as if the camera is moving with the energy of the festival. It should not feel too polished, stiff, or overly staged. The image can be intimate, fluid, and full of motion, always led by the music.</p>
+      </div>
+    </section>
+
+    <section class="section" id="heroine">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">02 / On Camera</p>
+          <h2>Heroine Presence</h2>
+        </div>
+        <p class="section-intro">When I appear in the video, the feeling should become more cinematic, feminine, confident, and slightly mysterious.</p>
+      </div>
+      <div class="grid">
+        <article class="video-card">
+          <video src="heroine reference.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="card-body">
+            <p class="label">Heroine reference</p>
+            <h3>A visual character, not just a person being filmed</h3>
+            <p>Treat my presence with more atmosphere, intention, and visual drama. I should feel iconic inside the world of the video.</p>
+          </div>
+        </article>
+        <div class="phrase-grid" aria-label="Heroine visual language">
+          <div class="phrase">Cinematic presence</div>
+          <div class="phrase">Feminine power</div>
+          <div class="phrase">Soft mystery</div>
+          <div class="phrase">Iconic framing</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="vibe">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">03 / Energy</p>
+          <h2>Vibe</h2>
+        </div>
+        <p class="section-intro">These references guide the emotional temperature: movement, freedom, vitality, spontaneity, and a sense of release inside the music.</p>
+      </div>
+      <div class="grid">
+        <article class="video-card">
+          <video src="vibe reference 1.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="card-body">
+            <p class="label">Vibe reference 1</p>
+            <h3>Free and alive</h3>
+            <p>Use this as a guide for looseness, instinct, and the feeling of being fully inside the moment.</p>
+          </div>
+        </article>
+        <article class="video-card">
+          <video src="vibe reference 2.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="card-body">
+            <p class="label">Vibe reference 2</p>
+            <h3>Movement and breath</h3>
+            <p>The video can feel raw in the right moments, as long as it still feels beautiful and intentional.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="oriental">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">04 / Post Texture</p>
+          <h2>Oriental / Anime Layer</h2>
+        </div>
+        <p class="section-intro">These are not literal references to copy. They are for visual language, atmosphere, and post-production experiments.</p>
+      </div>
+      <div class="grid three">
+        <article class="video-card">
+          <video src="something oriental.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="card-body">
+            <p class="label">Oriental reference</p>
+            <h3>Layered images</h3>
+            <p>Explore overlapping frames, double exposure, and images merging into each other.</p>
+          </div>
+        </article>
+        <article class="video-card">
+          <video src="something oriental as well.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="card-body">
+            <p class="label">Oriental reference</p>
+            <h3>Bleeding texture</h3>
+            <p>Think of soft bleeding effects, dissolving edges, staining, or ink-like transitions.</p>
+          </div>
+        </article>
+        <article class="video-card">
+          <video src="something also oriental.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="card-body">
+            <p class="label">Oriental reference</p>
+            <h3>Anime-inspired atmosphere</h3>
+            <p>Use animated-feeling framing, light trails, Eastern details, and stylized transitions.</p>
+          </div>
+        </article>
+      </div>
+      <div class="note" style="margin-top: 18px;">
+        <strong>Important</strong>
+        <p>The final video should feel cool, distinctive, and subtly oriental, without becoming a literal costume, theme, or imitation of the references.</p>
+      </div>
+    </section>
+
+    <section class="section" id="editing">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">05 / Rhythm</p>
+          <h2>Editing Style</h2>
+        </div>
+        <p class="section-intro">Fast flashes are welcome if they work with the music, but they are not required everywhere. The edit should follow the track first.</p>
+      </div>
+      <div class="grid">
+        <article class="video-card">
+          <video src="speed reference.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="card-body">
+            <p class="label">Speed reference</p>
+            <h3>Use only if helpful</h3>
+            <p>Some moments can be fast, sharp, and energetic. Other moments can breathe when the music and image need atmosphere.</p>
+          </div>
+        </article>
+        <article class="video-card">
+          <video src="something funny.mp4" controls muted playsinline preload="metadata"></video>
+          <div class="card-body">
+            <p class="label" style="color: var(--gold);">Social media only</p>
+            <h3>Playful side content</h3>
+            <p>This is separate from the main film. It can inspire short, casual, unexpected clips for social media around the main shoot.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="watch">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">06 / Meeting Flow</p>
+          <h2>How To Present It</h2>
+        </div>
+        <p class="section-intro">Show the videos in a guided sequence so each reference has one clear job.</p>
+      </div>
+      <ol class="sequence">
+        <li><span><strong>main reference.mp4</strong>This is the closest reference for the main concept video.</span></li>
+        <li><span><strong>heroine reference.mp4</strong>This is the feeling I want when I appear on screen.</span></li>
+        <li><span><strong>vibe reference 1.mp4 + vibe reference 2.mp4</strong>These are for the emotional energy: free, alive, spontaneous, and music-driven.</span></li>
+        <li><span><strong>oriental references</strong>These are for visual texture and post-production ideas: layering, bleeding, overlapping images, anime-inspired framing, and Eastern atmosphere.</span></li>
+        <li><span><strong>speed reference.mp4</strong>This can be used for rhythm and pacing if useful.</span></li>
+        <li><span><strong>something funny.mp4</strong>This is not for the main film. It is more for social media ideas.</span></li>
+      </ol>
+    </section>
+
+    <section class="closing">
+      <div class="message">
+        <p>Hi Norbert, I prepared a small moodboard for the festival concept video. The main reference is the closest direction for the overall video. The heroine reference shows how I would like to appear on camera. The vibe references are about energy, freedom, and movement. The oriental/anime references are mainly for post-production texture, such as layering, soft bleeding, overlapping images, and Eastern visual atmosphere. The funny reference is separate from the main video and is only for possible social media ideas. For the edit, I am open to fast flashes or slower breathing moments, as long as the rhythm follows the music.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
